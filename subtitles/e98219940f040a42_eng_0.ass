@@ -1,0 +1,226 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:19.44,0:01:21.00,Default,,0,0,0,,Ali, are you awake?
+Dialogue: 0,0:01:21.88,0:01:23.40,Default,,0,0,0,,{\an8}I have to go and\Nwork this weekend.
+Dialogue: 0,0:01:23.48,0:01:25.20,Default,,0,0,0,,{\an8}Don’t forget to clean\Nthe house later.
+Dialogue: 0,0:01:27.80,0:01:30.24,Default,,0,0,0,,Ali? Are you okay?
+Dialogue: 0,0:01:33.60,0:01:36.76,Default,,0,0,0,,Your performance this time\Nwas not quite satisfactory.
+Dialogue: 0,0:01:36.84,0:01:38.16,Default,,0,0,0,,Your Performance was bad!
+Dialogue: 0,0:01:38.24,0:01:39.76,Default,,0,0,0,,You have no strategy,
+Dialogue: 0,0:01:39.84,0:01:42.16,Default,,0,0,0,,no cooperation and were too hasty.
+Dialogue: 0,0:01:42.52,0:01:43.92,Default,,0,0,0,,How do you expect to become an agent?
+Dialogue: 0,0:01:44.00,0:01:48.20,Default,,0,0,0,,Next time, do not engage if\Nyou don’t think you will win.
+Dialogue: 0,0:01:48.32,0:01:51.32,Default,,0,0,0,,You still have the option\Nto get other intel.
+Dialogue: 0,0:01:51.48,0:01:52.80,Default,,0,0,0,,And Ali...
+Dialogue: 0,0:01:52.96,0:01:56.04,Default,,0,0,0,,You should not have left your team
+Dialogue: 0,0:01:56.12,0:01:58.72,Default,,0,0,0,,to face a bigger number of\Nenemies on your own.
+Dialogue: 0,0:02:00.96,0:02:02.00,Default,,0,0,0,,Ali?
+Dialogue: 0,0:02:04.12,0:02:05.44,Default,,0,0,0,,Okay.
+Dialogue: 0,0:02:06.64,0:02:08.52,Default,,0,0,0,,Oh no! I'm late!
+Dialogue: 0,0:02:09.00,0:02:11.36,Default,,0,0,0,,Food is in the kitchen.\NDon’t forget to eat.
+Dialogue: 0,0:02:14.08,0:02:17.08,Default,,0,0,0,,I’m going Comot. Look after Ali.
+Dialogue: 0,0:02:18.12,0:02:20.20,Default,,0,0,0,,Good morning, Dr. G!
+Dialogue: 0,0:02:20.28,0:02:21.32,Default,,0,0,0,,Oh, Viktor!
+Dialogue: 0,0:02:21.40,0:02:24.84,Default,,0,0,0,,I wasn’t speaking to Comot just now.
+Dialogue: 0,0:02:26.12,0:02:27.24,Default,,0,0,0,,Okay.
+Dialogue: 0,0:02:28.40,0:02:29.60,Default,,0,0,0,,Ali is upstairs.
+Dialogue: 0,0:02:29.68,0:02:31.96,Default,,0,0,0,,I have to go. Play nicely!
+Dialogue: 0,0:02:36.32,0:02:37.36,Default,,0,0,0,,Yes, Dad?
+Dialogue: 0,0:02:37.44,0:02:39.84,Default,,0,0,0,,Ali, Ali, open the door.
+Dialogue: 0,0:02:41.12,0:02:43.88,Default,,0,0,0,,Hey! The new Detective\NJebat Game is live.
+Dialogue: 0,0:02:43.96,0:02:45.00,Default,,0,0,0,,Have you installed it?
+Dialogue: 0,0:02:45.60,0:02:47.00,Default,,0,0,0,,Er... not yet.
+Dialogue: 0,0:02:47.08,0:02:49.20,Default,,0,0,0,,Here, let me do it.
+Dialogue: 0,0:02:50.40,0:02:52.68,Default,,0,0,0,,Sorry, my room is a mess.
+Dialogue: 0,0:02:52.88,0:02:55.12,Default,,0,0,0,,Hmm? Never mind. Not my room.
+Dialogue: 0,0:03:00.48,0:03:03.56,Default,,0,0,0,,Hey, are you okay? You look so down.
+Dialogue: 0,0:03:04.72,0:03:08.32,Default,,0,0,0,,No, I’m just stressed\Nabout the stamp club.
+Dialogue: 0,0:03:08.44,0:03:11.04,Default,,0,0,0,,Ha, it’s downloading!
+Dialogue: 0,0:04:30.24,0:04:31.72,Default,,0,0,0,,What’s going on?
+Dialogue: 0,0:04:34.44,0:04:37.24,Default,,0,0,0,,What are we supposed to do?\NThis has never happened before!
+Dialogue: 0,0:04:40.24,0:04:43.04,Default,,0,0,0,,Attention, dear passengers,
+Dialogue: 0,0:04:43.20,0:04:46.32,Default,,0,0,0,,we are experiencing some\Ntechnical problems.
+Dialogue: 0,0:04:46.40,0:04:48.52,Default,,0,0,0,,We apologize for the\Ninconvenience caused
+Dialogue: 0,0:04:48.60,0:04:50.96,Default,,0,0,0,,and we hope for your\Npatience while we fix this problem.
+Dialogue: 0,0:04:54.56,0:04:55.92,Default,,0,0,0,,Oh, dear.
+Dialogue: 0,0:04:57.12,0:05:00.20,Default,,0,0,0,,Ali, where are you? I’m about to win!
+Dialogue: 0,0:05:00.40,0:05:03.12,Default,,0,0,0,,Ahhh! This guy is still chasing me!
+Dialogue: 0,0:05:03.36,0:05:11.16,Default,,0,0,0,,Yeah! Got it! Super-mega-combo-\Nultra-platinum high score! Power! GG!
+Dialogue: 0,0:05:11.72,0:05:14.12,Default,,0,0,0,,Arghh! Lost again!
+Dialogue: 0,0:05:16.04,0:05:17.68,Default,,0,0,0,,Hey, don’t be so tense.
+Dialogue: 0,0:05:17.76,0:05:22.64,Default,,0,0,0,,You lose now, doesn’t mean\Nyou’re going to lose forever.
+Dialogue: 0,0:05:22.72,0:05:25.16,Default,,0,0,0,,It’s good, anyway.
+Dialogue: 0,0:05:25.24,0:05:27.92,Default,,0,0,0,,You have the opportunity to\Nlearn about your weaknesses.
+Dialogue: 0,0:05:28.52,0:05:30.28,Default,,0,0,0,,You can try again after this,
+Dialogue: 0,0:05:30.36,0:05:33.88,Default,,0,0,0,,be stronger and\Nincrease your level. Yeah!
+Dialogue: 0,0:05:37.84,0:05:41.36,Default,,0,0,0,,Hey! Since when has\Nshe been calling you?
+Dialogue: 0,0:05:41.44,0:05:44.32,Default,,0,0,0,,Er, no, maybe it’s the stamp club.
+Dialogue: 0,0:05:47.64,0:05:50.12,Default,,0,0,0,,-Hello?\N-{\i1}Ali, we have a mission today.{\i0}
+Dialogue: 0,0:05:50.24,0:05:51.40,Default,,0,0,0,,{\i1}See you at the academy!{\i0}
+Dialogue: 0,0:05:57.60,0:05:59.00,Default,,0,0,0,,Hey!
+Dialogue: 0,0:06:03.20,0:06:05.84,Default,,0,0,0,,You’re in the academy\Nand you’re still late?
+Dialogue: 0,0:06:06.92,0:06:07.88,Default,,0,0,0,,General?
+Dialogue: 0,0:06:07.96,0:06:11.32,Default,,0,0,0,,What? You think being in the\Nacademy you won’t see me anymore?
+Dialogue: 0,0:06:11.40,0:06:12.56,Default,,0,0,0,,Get up. Quickly!
+Dialogue: 0,0:06:13.60,0:06:14.72,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:06:14.84,0:06:18.44,Default,,0,0,0,,Every week all of you will be given\Na mission as your assignment.
+Dialogue: 0,0:06:18.52,0:06:23.04,Default,,0,0,0,,It will be carried out in\Nteams and lead by a mentor.
+Dialogue: 0,0:06:23.56,0:06:26.80,Default,,0,0,0,,Because of your dismal\Nperformance last time,
+Dialogue: 0,0:06:26.88,0:06:30.20,Default,,0,0,0,,you will be reassigned\Nto your former team.
+Dialogue: 0,0:06:30.28,0:06:31.08,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:32.60,0:06:35.24,Default,,0,0,0,,Ha, ha. It’s fine, right, Ali?
+Dialogue: 0,0:06:35.44,0:06:37.80,Default,,0,0,0,,So, what is our mission this time?
+Dialogue: 0,0:06:37.96,0:06:39.84,Default,,0,0,0,,-Hmm, Agent Leon.\N-General?
+Dialogue: 0,0:06:39.92,0:06:42.76,Default,,0,0,0,,Your team will go the\Nsouth of Cyberaya and
+Dialogue: 0,0:06:42.84,0:06:46.36,Default,,0,0,0,,deal with the Beta Corp\Nreactor leak situation.
+Dialogue: 0,0:06:46.44,0:06:51.04,Default,,0,0,0,,Please take extra precaution as a few\Nsmall explosions have already begun.
+Dialogue: 0,0:06:52.32,0:06:55.84,Default,,0,0,0,,All right. Bulat, Moon, Chris.\NYou guys are with me.
+Dialogue: 0,0:06:57.36,0:07:01.40,Default,,0,0,0,,Karya, your team will\Ngo there as well,
+Dialogue: 0,0:07:01.48,0:07:02.68,Default,,0,0,0,,as the defence line so that
+Dialogue: 0,0:07:02.76,0:07:04.44,Default,,0,0,0,,no outside threat can\Ntake advantage of the situation.
+Dialogue: 0,0:07:04.80,0:07:08.48,Default,,0,0,0,,Settled! Khai, Iman, Jet.
+Dialogue: 0,0:07:10.00,0:07:11.72,Default,,0,0,0,,Act quickly.
+Dialogue: 0,0:07:12.88,0:07:14.04,Default,,0,0,0,,Bakar!
+Dialogue: 0,0:07:15.36,0:07:20.76,Default,,0,0,0,,There’s a report of a virus hit\Nat the Maya Park Transit station.
+Dialogue: 0,0:07:20.84,0:07:22.84,Default,,0,0,0,,Go and investigate and\Nsolve the problem.
+Dialogue: 0,0:07:22.96,0:07:24.72,Default,,0,0,0,,Report to MATA if necessary.
+Dialogue: 0,0:07:25.68,0:07:29.52,Default,,0,0,0,,Er, General? Do we\Nhave to wear masks?
+Dialogue: 0,0:07:29.60,0:07:30.96,Default,,0,0,0,,What if it’s infectious?
+Dialogue: 0,0:07:31.04,0:07:33.80,Default,,0,0,0,,This kid! It’s a computer virus!
+Dialogue: 0,0:07:35.88,0:07:39.16,Default,,0,0,0,,Ha ha, I was just trying to test Ali.
+Dialogue: 0,0:07:39.40,0:07:41.12,Default,,0,0,0,,Come on, Zass. You’re with us.
+Dialogue: 0,0:07:44.08,0:07:45.00,Default,,0,0,0,,Why Zass?
+Dialogue: 0,0:07:45.08,0:07:47.00,Default,,0,0,0,,Well then, you want to go with Rudy?
+Dialogue: 0,0:07:47.44,0:07:48.28,Default,,0,0,0,,Er...
+Dialogue: 0,0:07:51.52,0:07:52.40,Default,,0,0,0,,Quickly!
+Dialogue: 0,0:07:53.00,0:07:54.08,Default,,0,0,0,,Ali!
+Dialogue: 0,0:07:55.84,0:07:59.48,Default,,0,0,0,,This is your first mission\Nas an academy student.
+Dialogue: 0,0:07:59.80,0:08:01.76,Default,,0,0,0,,Don’t mess it up!
+Dialogue: 0,0:08:06.00,0:08:08.24,Default,,0,0,0,,Excuse me, excuse me!
+Dialogue: 0,0:08:11.24,0:08:12.76,Default,,0,0,0,,Huh? What’s happening?\NWho closed the entrance?
+Dialogue: 0,0:08:12.96,0:08:15.52,Default,,0,0,0,,Looks like it’s worse\Nthan we expected.
+Dialogue: 0,0:08:15.76,0:08:16.76,Default,,0,0,0,,Come on, let’s go and see.
+Dialogue: 0,0:08:16.84,0:08:19.72,Default,,0,0,0,,Hey, wait. You can’t just go.
+Dialogue: 0,0:08:20.12,0:08:20.92,Default,,0,0,0,,Why not?
+Dialogue: 0,0:08:21.00,0:08:22.92,Default,,0,0,0,,MATA operated in secret.
+Dialogue: 0,0:08:23.00,0:08:24.80,Default,,0,0,0,,Even the police don’t know we exist.
+Dialogue: 0,0:08:25.04,0:08:29.36,Default,,0,0,0,,Oh... so, you want me to use\NIRIS and find a way in?
+Dialogue: 0,0:08:29.44,0:08:31.44,Default,,0,0,0,,No need. Zass is already on the way.
+Dialogue: 0,0:08:39.84,0:08:42.92,Default,,0,0,0,,Quickly, we have to find\Nand destroy the virus.
+Dialogue: 0,0:08:43.00,0:08:43.84,Default,,0,0,0,,Okay!
+Dialogue: 0,0:08:43.96,0:08:47.00,Default,,0,0,0,,Yay! The agents have come to play.
+Dialogue: 0,0:08:47.36,0:08:49.56,Default,,0,0,0,,How did he know it’s us?
+Dialogue: 0,0:08:50.80,0:08:51.88,Default,,0,0,0,,Neonimus!
+Dialogue: 0,0:08:52.92,0:08:57.44,Default,,0,0,0,,Neonimus? Who hacked MATA\Nbase defence system?
+Dialogue: 0,0:08:57.52,0:09:00.24,Default,,0,0,0,,Correct! Ha ha. It was\Nhilarious wasn’t it?
+Dialogue: 0,0:09:00.36,0:09:02.72,Default,,0,0,0,,It was fun seeing you guys in chaos.
+Dialogue: 0,0:09:02.80,0:09:04.40,Default,,0,0,0,,{\an8}But today, it seems,
+Dialogue: 0,0:09:04.48,0:09:08.00,Default,,0,0,0,,{\an8}there are more players. Well then...
+Dialogue: 0,0:09:08.08,0:09:09.80,Default,,0,0,0,,Are you ready to start the game?
+Dialogue: 0,0:09:09.88,0:09:13.72,Default,,0,0,0,,Okay, why don’t you\Ntry and stop my virus
+Dialogue: 0,0:09:13.80,0:09:17.88,Default,,0,0,0,,before the whole system\Nin place is attacked?
+Dialogue: 0,0:09:18.52,0:09:19.68,Default,,0,0,0,,We don’t have much time.
+Dialogue: 0,0:09:19.76,0:09:21.12,Default,,0,0,0,,Quick, let’s go to the\Nmain control room.
+Dialogue: 0,0:09:21.20,0:09:23.28,Default,,0,0,0,,We can monitor the whole\Nsystem from there.
+Dialogue: 0,0:09:50.00,0:09:50.52,Default,,0,0,0,,Done.
+Dialogue: 0,0:09:50.84,0:09:51.40,Default,,0,0,0,,-Hey!
+Dialogue: 0,0:09:51.68,0:09:54.56,Default,,0,0,0,,Surely you don’t think\Nit’s that easy to be done?
+Dialogue: 0,0:09:57.88,0:10:00.32,Default,,0,0,0,,He’s attacking the\Nsystem through other
+Dialogue: 0,0:10:00.40,0:10:02.72,Default,,0,0,0,,machines that are\Nconnected to this network.
+Dialogue: 0,0:10:02.84,0:10:04.12,Default,,0,0,0,,How is that possible?
+Dialogue: 0,0:10:04.20,0:10:06.28,Default,,0,0,0,,He is either in this building
+Dialogue: 0,0:10:06.36,0:10:08.88,Default,,0,0,0,,or there is something\Nhe’s using to activate--
+Dialogue: 0,0:10:08.96,0:10:09.88,Default,,0,0,0,,-Meow...
+Dialogue: 0,0:10:10.16,0:10:13.40,Default,,0,0,0,,Comot? Hey, where did Comot go?
+Dialogue: 0,0:10:22.40,0:10:25.44,Default,,0,0,0,,Comot is down there!\NHe’s trying to catch...
+Dialogue: 0,0:10:26.36,0:10:27.92,Default,,0,0,0,,a weird looking robot.
+Dialogue: 0,0:10:28.36,0:10:31.32,Default,,0,0,0,,Maybe that is what\NNeonimus is using to hack this place.
+Dialogue: 0,0:10:31.40,0:10:34.52,Default,,0,0,0,,Get the robot here\Nso we can trace his signal.
+Dialogue: 0,0:10:34.60,0:10:38.08,Default,,0,0,0,,Okay. Come on. Alicia you\Ngo on and stop him from here.
+Dialogue: 0,0:10:41.08,0:10:42.00,Default,,0,0,0,,Over there!
+Dialogue: 0,0:10:58.28,0:10:59.36,Default,,0,0,0,,Ishh...
+Dialogue: 0,0:11:16.36,0:11:17.48,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:11:18.76,0:11:19.96,Default,,0,0,0,,Get him!
+Dialogue: 0,0:11:32.12,0:11:33.72,Default,,0,0,0,,{\i1}-Hello? Are you guys okay?{\i0}
+Dialogue: 0,0:11:33.80,0:11:34.72,Default,,0,0,0,,{\i1}What’s that sound?{\i0}
+Dialogue: 0,0:11:34.80,0:11:38.92,Default,,0,0,0,,Er, the target has been crushed.
+Dialogue: 0,0:11:43.60,0:11:44.68,Default,,0,0,0,,We did it!
+Dialogue: 0,0:11:45.64,0:11:49.60,Default,,0,0,0,,Incredible!\NMuch faster than I expected.
+Dialogue: 0,0:11:49.68,0:11:51.80,Default,,0,0,0,,But that is just for warm-up.
+Dialogue: 0,0:11:52.52,0:11:56.00,Default,,0,0,0,,Now for the real challenge.
+Dialogue: 0,0:11:57.32,0:11:58.64,Default,,0,0,0,,What are you trying to do?
+Dialogue: 0,0:11:58.76,0:12:02.80,Default,,0,0,0,,I’ve modified the train\Ntrack and in just a moment,
+Dialogue: 0,0:12:02.88,0:12:07.20,Default,,0,0,0,,another train will come from\Nthe opposite direction.
+Dialogue: 0,0:12:08.52,0:12:10.36,Default,,0,0,0,,Er, that means?
+Dialogue: 0,0:12:10.44,0:12:15.16,Default,,0,0,0,,It means, both trains\Nare going kaboom!
+Dialogue: 0,0:12:17.48,0:12:18.88,Default,,0,0,0,,It’s not working anymore!
+Dialogue: 0,0:12:21.48,0:12:23.28,Default,,0,0,0,,Uncle? Help!
+Dialogue: 0,0:12:23.36,0:12:25.12,Default,,0,0,0,,Ali, where are you?
+Dialogue: 0,0:12:25.36,0:12:28.88,Default,,0,0,0,,He’s in the train. He he he,\Nbecause he is so special,
+Dialogue: 0,0:12:28.96,0:12:31.16,Default,,0,0,0,,I’m going to let him play a bit more.
+Dialogue: 0,0:12:31.68,0:12:33.92,Default,,0,0,0,,Oops, another minute gone.
+Dialogue: 0,0:12:34.32,0:12:37.04,Default,,0,0,0,,All right, you guys now\Nhave four minutes left.
+Dialogue: 0,0:12:37.76,0:12:39.08,Default,,0,0,0,,Ali, listen.
+Dialogue: 0,0:12:39.16,0:12:42.68,Default,,0,0,0,,{\i1}-You can change tracks manually{\i0}\N{\i1}from inside the train.{\i0}
+Dialogue: 0,0:12:43.44,0:12:44.36,Default,,0,0,0,,Okay.
+Dialogue: 0,0:12:44.80,0:12:48.64,Default,,0,0,0,,Well, you don’t think I’ll\Nmake things that easy, do you?
+Dialogue: 0,0:12:52.52,0:12:53.52,Default,,0,0,0,,What’s that?
+Dialogue: 0,0:12:56.24,0:12:57.84,Default,,0,0,0,,Ali, watch out!
+Dialogue: 0,0:13:04.80,0:13:07.76,Default,,0,0,0,,{\i1}Welcome to the boss level!{\i0}
+Dialogue: 0,0:13:27.24,0:13:28.84,Default,,0,0,0,,Alicia, What are you doing?
+Dialogue: 0,0:13:28.92,0:13:31.52,Default,,0,0,0,,It’s better not to\Ndepend too much on Ali.
+Dialogue: 0,0:13:31.80,0:13:33.88,Default,,0,0,0,,But, why repair this thing?
+Dialogue: 0,0:13:33.96,0:13:35.68,Default,,0,0,0,,To catch Neonimus!
+Dialogue: 0,0:13:43.20,0:13:45.40,Default,,0,0,0,,{\i1}-It’s not easy for{\i0}\N{\i1}me to get this Mecha.{\i0}
+Dialogue: 0,0:13:49.88,0:13:50.84,Default,,0,0,0,,It’s on!
+Dialogue: 0,0:13:50.96,0:13:52.16,Default,,0,0,0,,This is his location!
+Dialogue: 0,0:13:52.84,0:13:54.68,Default,,0,0,0,,Zass, can you catch up with the train?
+Dialogue: 0,0:13:55.16,0:13:56.36,Default,,0,0,0,,Go and help Ali.
+Dialogue: 0,0:13:56.60,0:13:58.32,Default,,0,0,0,,Alicia, Comot, let’s go.
+Dialogue: 0,0:13:58.76,0:13:59.64,Default,,0,0,0,,Meow?
+Dialogue: 0,0:14:05.12,0:14:08.96,Default,,0,0,0,,You’re hiding? Are you scared?
+Dialogue: 0,0:14:20.88,0:14:23.76,Default,,0,0,0,,Hahaha, is that all\Nthe skills you have?
+Dialogue: 0,0:14:23.92,0:14:26.56,Default,,0,0,0,,It’s so boring when it ends so fast.
+Dialogue: 0,0:14:34.44,0:14:37.08,Default,,0,0,0,,So, you called a friend?
+Dialogue: 0,0:14:42.92,0:14:44.88,Default,,0,0,0,,Huh, what’s wrong?
+Dialogue: 0,0:15:01.28,0:15:02.56,Default,,0,0,0,,Blast you!
+Dialogue: 0,0:15:07.72,0:15:09.80,Default,,0,0,0,,Zass, distract him.
+Dialogue: 0,0:15:10.40,0:15:12.96,Default,,0,0,0,,I think I know what to do.
+Dialogue: 0,0:15:14.24,0:15:16.20,Default,,0,0,0,,Yes, it’s on again.
+Dialogue: 0,0:15:27.56,0:15:30.96,Default,,0,0,0,,Drat! Why do\NI have to keep recharging?
+Dialogue: 0,0:15:47.56,0:15:49.96,Default,,0,0,0,,Hey! That’s not fair!
+Dialogue: 0,0:15:54.84,0:15:59.12,Default,,0,0,0,,Huh! This thing is busted!
+Dialogue: 0,0:16:01.80,0:16:02.80,Default,,0,0,0,,Arghh!
+Dialogue: 0,0:16:04.64,0:16:06.00,Default,,0,0,0,,Why are you so mad?
+Dialogue: 0,0:16:06.08,0:16:07.64,Default,,0,0,0,,We’re just playing a game, right?
+Dialogue: 0,0:16:12.80,0:16:15.00,Default,,0,0,0,,Take that. Good luck!
+Dialogue: 0,0:16:26.04,0:16:30.28,Default,,0,0,0,,{\i1}Blast it! Nothing goes to plan!{\i0}\N{\i1}I don’t want to play anymore!{\i0}
+Dialogue: 0,0:16:32.28,0:16:33.24,Default,,0,0,0,,Huh?
+Dialogue: 0,0:16:40.96,0:16:42.48,Default,,0,0,0,,Uncle, the train\Nis in blackout!
+Dialogue: 0,0:16:42.56,0:16:45.20,Default,,0,0,0,,What do I do? I can’t\Nchange the track.
+Dialogue: 0,0:16:45.48,0:16:48.32,Default,,0,0,0,,{\i1}What? I can’t hear you. Please repeat!{\i0}
+Dialogue: 0,0:16:52.60,0:16:53.60,Default,,0,0,0,,Wait!
+Dialogue: 0,0:17:02.52,0:17:05.44,Default,,0,0,0,,Really... we did not collide?
+Dialogue: 0,0:17:08.80,0:17:10.96,Default,,0,0,0,,Then, why did he\Nsay it’s going to collide?
+Dialogue: 0,0:17:11.96,0:17:13.24,Default,,0,0,0,,Are you kidding me?
+Dialogue: 0,0:17:14.20,0:17:17.04,Default,,0,0,0,,He hacked from here?
+Dialogue: 0,0:17:27.00,0:17:30.16,Default,,0,0,0,,Almost there, almost there!
+Dialogue: 0,0:17:31.32,0:17:32.48,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:17:32.56,0:17:38.36,Default,,0,0,0,,{\an8}{\i1}Wow! Super-mega-combo-{\i0}\N{\i1}ultra-platinum high score! Power!{\i0}
+Dialogue: 0,0:17:38.44,0:17:39.28,Default,,0,0,0,,Ali?
+Dialogue: 0,0:17:39.44,0:17:41.44,Default,,0,0,0,,Hey, my dad’s home. Bye!
+Dialogue: 0,0:17:41.52,0:17:42.64,Default,,0,0,0,,Bye!
+Dialogue: 0,0:17:44.64,0:17:46.64,Default,,0,0,0,,Ali, what are you doing?
+Dialogue: 0,0:17:50.88,0:17:53.84,Default,,0,0,0,,Hmm, playing until he drops off?
